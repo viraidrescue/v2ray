@@ -1,4 +1,4 @@
-name = "cf-xray-proxy"
+name = "usa"
 main = "src/index.ts"
 compatibility_date = "2026-02-10"
 workers_dev = true
